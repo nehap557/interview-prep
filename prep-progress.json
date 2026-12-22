@@ -20,6 +20,7 @@
  },
  "notes": {
   "contains-duplicate": "Make sure to consider that there is an easier way to solve this than a hashmap? Also explain brute force",
+  "top-k-frequent-elements": "Make sure to account for the fact that it is a min heap and when you do heappop, itll delete the min ALWAYS",
   "valid-anagram": "See past the hashmaps, and think about other ways to make it more simple..."
  }
 }
